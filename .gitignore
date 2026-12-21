@@ -1,0 +1,10 @@
+# Generated slicer outputs (re-slice per printer/filament)
+*.gcode
+*.gcode.3mf
+
+# OS / editor noise
+.DS_Store
+._*
+Thumbs.db
+__pycache__/
+*.py[cod]
