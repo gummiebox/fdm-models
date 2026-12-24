@@ -1,15 +1,16 @@
 # FDM Models
 
-A running log of parametric, support-free, low-filament 3D printable FDM models generated with [build123d](https://github.com/gumyr/build123d) (sized for a Bambu Lab H2D).
+A running log of parametric, support-free, low-filament 3D printable FDM models created in **SolidCraft** (plus earlier [build123d](https://github.com/gumyr/build123d) entries; sized for a Bambu Lab H2D).
 
 Also linked from [Makes & Crafts Free Downloads](https://www.makesandcrafts.com/downloads/free/).
 
-Each model lives in `models/<slug>/` with its parametric Python source (`.py`, when code-generated), printable mesh (`.stl`), CAD solid (`.step`), preview render (`_preview.png`), and a model card (`README.md`).
+Each model lives in `models/<slug>/` with its editable native SolidCraft project (`.sc`, or legacy `.py` for earlier code-CAD entries), printable mesh (`.stl`), CAD solid (`.step`), preview render (`_preview.png`), and a model card (`README.md`).
 
 ## Model Log
 
 | Date | Model | Category | Preview | Dimensions (W × D × H) | Supports | Files |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | [Self-Draining Kitchen Sink Sponge & Brush Caddy](models/sink-sponge-brush-caddy/) | Kitchen | <img src="models/sink-sponge-brush-caddy/sink-sponge-brush-caddy_preview.png" width="150" alt="Self-Draining Kitchen Sink Sponge & Brush Caddy preview" /> | 162.6 × 122 × 76 mm | None (0%) | [STL](models/sink-sponge-brush-caddy/sink-sponge-brush-caddy.stl) · [STEP](models/sink-sponge-brush-caddy/sink-sponge-brush-caddy.step) · [SolidCraft](models/sink-sponge-brush-caddy/sink-sponge-brush-caddy.sc) |
 | 2026-12-20 | [Xbox Series X Horizontal Cooling Feet (Pair)](models/xbox-series-x-cooling-feet/) | Gaming / Xbox | <img src="models/xbox-series-x-cooling-feet/xbox-series-x-cooling-feet_preview.png" width="150" alt="Xbox Series X Cooling Feet preview" /> | 164.6 × 76 × 24 mm (pair) | None (0%) | [STL](models/xbox-series-x-cooling-feet/xbox-series-x-cooling-feet.stl) · [STEP](models/xbox-series-x-cooling-feet/xbox-series-x-cooling-feet.step) · [build123d](models/xbox-series-x-cooling-feet/xbox-series-x-cooling-feet.py) |
 | 2026-12-20 | [Xbox Series X\|S Wall-Mount Controller Cradle](models/xbox-controller-wall-mount/) | Gaming / Xbox | <img src="models/xbox-controller-wall-mount/xbox-controller-wall-mount_preview.png" width="150" alt="Xbox Controller Wall Mount preview" /> | 66 × 76 × 63 mm | None (0%) | [STL](models/xbox-controller-wall-mount/xbox-controller-wall-mount.stl) · [STEP](models/xbox-controller-wall-mount/xbox-controller-wall-mount.step) · [build123d](models/xbox-controller-wall-mount/xbox-controller-wall-mount.py) |
 | 2026-12-20 | [Xbox Series X\|S Minimalist Desk Controller Stand](models/xbox-controller-desk-stand/) | Gaming / Xbox | <img src="models/xbox-controller-desk-stand/xbox-controller-desk-stand_preview.png" width="150" alt="Xbox Controller Desk Stand preview" /> | 68 × 86 × 74 mm | None (0%) | [STL](models/xbox-controller-desk-stand/xbox-controller-desk-stand.stl) · [STEP](models/xbox-controller-desk-stand/xbox-controller-desk-stand.step) · [build123d](models/xbox-controller-desk-stand/xbox-controller-desk-stand.py) |
@@ -28,7 +29,7 @@ fdm-models/
 └── models/
     └── <model-slug>/
         ├── README.md          # Model details, dimensions, print settings
-        ├── <model-slug>.py    # Parametric build123d source (when applicable)
+        ├── <model-slug>.sc    # Editable SolidCraft project (or legacy .py)
         ├── <model-slug>.stl   # Ready-to-slice mesh (flat bottom at Z=0)
         ├── <model-slug>.step  # Editable CAD solid
         └── <model-slug>_preview.png
